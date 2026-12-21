@@ -4,15 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Omerti5 Games – Roblox Games</title>
-<meta name="description" content="Omerti5 Games: Ragdoll Launch: Fly &amp; Pet Simulator and Night Checkpoint: Horror | Gece Gümrüğü on Roblox.">
+<meta name="description" content="Play free Roblox games by Omerti5 Games: Ragdoll Launch and Night Checkpoint horror. Crash Cart: Build &amp; Launch is coming soon.">
 <meta property="og:title" content="Omerti5 Games">
 <meta property="og:description" content="Play Ragdoll Launch and Night Checkpoint on Roblox.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://omerti5.github.io/games/">
 <meta property="og:site_name" content="Omerti5 Games">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
 <meta property="og:image" content="https://omerti5.github.io/games/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Omerti5 Games on Roblox">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Omerti5 Games">
 <meta name="twitter:description" content="Play Ragdoll Launch and Night Checkpoint on Roblox.">
@@ -20,6 +23,9 @@
 <link rel="canonical" href="https://omerti5.github.io/games/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c5cff'/><stop offset='1' stop-color='%2322d3ee'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='%230b0d14'/><path d='M14 46V18h18a10 10 0 0 1 0 20H22' fill='none' stroke='url(%23g)' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='46' cy='46' r='5' fill='url(%23g)'/></svg>">
 <meta name="theme-color" content="#0b0d14">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://omerti5.github.io/games/#org","name":"Omerti5 Games","url":"https://omerti5.github.io/games/","image":"https://omerti5.github.io/games/og.jpg?v=2","sameAs":["https://www.youtube.com/@Omerti5Games"]},{"@type":"VideoGame","@id":"https://omerti5.github.io/games/#ragdoll-launch","name":"Ragdoll Launch: Fly & Pet Simulator","description":"Slingshot simulator with pets and endless distance records.","image":"https://omerti5.github.io/games/img/RL_01_Cannon_Blast.jpg","gamePlatform":"Roblox","author":{"@id":"https://omerti5.github.io/games/#org"},"publisher":{"@id":"https://omerti5.github.io/games/#org"},"url":"https://www.roblox.com/join/2iizr","isAccessibleForFree":true},{"@type":"VideoGame","@id":"https://omerti5.github.io/games/#night-checkpoint","name":"Night Checkpoint: Horror | Gece Gümrüğü","description":"Horror game about a night shift at a border checkpoint: inspect visitors and spot the anomaly.","image":"https://omerti5.github.io/games/img/NC_01_Booth_Driver.jpg","gamePlatform":"Roblox","author":{"@id":"https://omerti5.github.io/games/#org"},"publisher":{"@id":"https://omerti5.github.io/games/#org"},"url":"https://www.roblox.com/join/nlqh8","isAccessibleForFree":true,"inLanguage":["en","tr"],"genre":"Horror"},{"@type":"VideoGame","@id":"https://omerti5.github.io/games/#crash-cart","name":"Crash Cart: Build & Launch","description":"Coming soon: build a vehicle from parts and launch it off a ramp.","image":"https://omerti5.github.io/games/img/CC_01_Rocket_Ramp_Blast.jpg","gamePlatform":"Roblox","author":{"@id":"https://omerti5.github.io/games/#org"},"publisher":{"@id":"https://omerti5.github.io/games/#org"},"creativeWorkStatus":"Coming soon"}]}
+</script>
 <style>
 :root{--bg:#0b0d14;--card:#141826;--line:#232a3f;--txt:#e9ecf5;--mut:#9aa3bd;--acc:#7c5cff;--acc2:#22d3ee}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -42,7 +48,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;ma
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-4px);border-color:var(--acc)}
-.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0f1220}
+.card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#0f1220}
 .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
 .body h2{font-size:1.25rem;line-height:1.25}
 .body .sub{color:var(--mut);font-size:.92rem}
@@ -56,6 +62,7 @@ li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;
 .shorts{margin-top:34px}.shorts h3{font-size:1.2rem;margin-bottom:12px}.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.sg{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;transition:border-color .15s}.sg:hover{border-color:var(--acc)}.sg img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#0f1220;flex:none}.sg span{font-size:.88rem;line-height:1.25}
 footer{margin-top:36px;text-align:center;color:var(--mut);font-size:.85rem}
 .card{position:relative}.badge{position:absolute;top:12px;left:12px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:800;font-size:.75rem;letter-spacing:.6px;text-transform:uppercase;padding:6px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.4)}.btn.off{border:1px dashed var(--line);color:var(--mut);background:var(--card);cursor:not-allowed;opacity:.8;user-select:none}.btn.off:hover{transform:none}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span.t{font-size:.75rem;font-weight:700;color:#c9d0e8;border:1px solid var(--line);background:rgba(124,92,255,.14);border-radius:999px;padding:3px 10px}
 [data-l]{display:none}
 html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
 </style>
@@ -82,6 +89,7 @@ html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
     <div class="body">
       <h2>Ragdoll Launch: Fly &amp; Pet Simulator</h2>
       <div class="sub"><span data-l="en">Slingshot simulator with pets and endless distance records.</span><span data-l="tr">Evcil hayvanlar ve sonsuz mesafe rekorları olan sapan simülatörü.</span></div>
+      <div class="tags"><span class="t"><span data-l="en">Live Events</span><span data-l="tr">Canlı Etkinlikler</span></span><span class="t">Forever Pack</span><span class="t">R15</span></div>
       <ul>
         <li><span data-l="en">Launch from a slingshot and fly past 100,000 m</span><span data-l="tr">Sapandan fırla ve 100.000 m'yi geç</span></li>
         <li><span data-l="en">Six biomes, from Ice to the Final World</span><span data-l="tr">Buz Diyarı'ndan Son Dünya'ya altı biyom</span></li>
@@ -97,6 +105,7 @@ html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
     <div class="body">
       <h2>Night Checkpoint: Horror | Gece Gümrüğü</h2>
       <div class="sub"><span data-l="en">Night shift at a border checkpoint. Something is wrong.</span><span data-l="tr">Bir sınır kapısında gece vardiyası. Bir şeyler ters.</span></div>
+      <div class="tags"><span class="t"><span data-l="en">Night Vision</span><span data-l="tr">Gece Görüşü</span></span><span class="t"><span data-l="en">Anomalies</span><span data-l="tr">Anomaliler</span></span><span class="t"><span data-l="en">Survival</span><span data-l="tr">Hayatta Kalma</span></span></div>
       <ul>
         <li><span data-l="en">Inspect visitors and spot the anomaly</span><span data-l="tr">Ziyaretçileri kontrol et, anomaliyi fark et</span></li>
         <li><span data-l="en">Use flashlight, thermometer and UV light</span><span data-l="tr">El feneri, termometre ve UV ışığı kullan</span></li>
@@ -113,6 +122,7 @@ html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
     <div class="body">
       <h2>Crash Cart</h2>
       <div class="sub"><span data-l="en">Build &amp; Launch &mdash; Physics Sandbox.</span><span data-l="tr">Yap &amp; Fırlat &mdash; Fizik Sandbox'ı.</span></div>
+      <div class="tags"><span class="t"><span data-l="en">Build &amp; Launch</span><span data-l="tr">Yap &amp; Fırlat</span></span><span class="t"><span data-l="en">12 Parts</span><span data-l="tr">12 Parça</span></span><span class="t"><span data-l="en">Coming Soon</span><span data-l="tr">Çok Yakında</span></span></div>
       <ul>
         <li><span data-l="en">Build your own crazy vehicle from parts</span><span data-l="tr">Parçalardan kendi çılgın aracını inşa et</span></li>
         <li><span data-l="en">Hit the ramp and launch it as far as you can</span><span data-l="tr">Rampadan fırlat, olabildiğince uzağa gönder</span></li>
@@ -135,12 +145,16 @@ html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
 </div>
 <script>
 (function(){
-  var h=document.documentElement,k="o5lang",l=null;
+  var h=document.documentElement,k="o5lang",l=null,d=document.querySelector('meta[name="description"]');
+  var T={en:["Omerti5 Games – Roblox Games",d.content],
+         tr:["Omerti5 Games – Roblox Oyunları","Omerti5 Games'in ücretsiz Roblox oyunları: Ragdoll Launch ve korku oyunu Gece Gümrüğü. Crash Cart çok yakında."]};
   try{l=localStorage.getItem(k)}catch(e){}
-  if(l!=="en"&&l!=="tr"){l=((navigator.language||"en").toLowerCase().indexOf("tr")===0)?"tr":"en"}
-  function set(x){h.lang=x;document.getElementById("b-en").className=x==="en"?"on":"";document.getElementById("b-tr").className=x==="tr"?"on":"";try{localStorage.setItem(k,x)}catch(e){}}
-  document.getElementById("b-en").onclick=function(){set("en")};
-  document.getElementById("b-tr").onclick=function(){set("tr")};
+  if(l!=="en"&&l!=="tr"){l=/^tr/i.test((navigator.languages&&navigator.languages[0])||navigator.language||"en")?"tr":"en"}
+  function set(x){
+    h.lang=x;document.title=T[x][0];d.content=T[x][1];
+    ["en","tr"].forEach(function(c){var b=document.getElementById("b-"+c);b.className=c===x?"on":"";b.setAttribute("aria-pressed",String(c===x))});
+  }
+  ["en","tr"].forEach(function(c){document.getElementById("b-"+c).onclick=function(){set(c);try{localStorage.setItem(k,c)}catch(e){}}});
   set(l);
 })();
 </script>
