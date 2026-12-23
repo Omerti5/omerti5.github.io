@@ -70,6 +70,10 @@ footer{margin-top:36px;text-align:center;color:var(--mut);font-size:.85rem}
 .code small{font:700 .72rem system-ui,sans-serif;color:var(--acc2)}
 .code:hover{border-style:solid}
 .promo p{width:100%;text-align:center;color:var(--mut);font-size:.82rem}
+.events{margin:0 0 34px}.events h3{font-size:1.2rem;margin-bottom:12px;display:flex;align-items:center;gap:8px}.events h3::before{content:"";width:8px;height:8px;border-radius:50%;background:#fbbf24;box-shadow:0 0 10px #fbbf24}
+.egrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ev{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-height:44px;transition:border-color .15s}.ev:hover{border-color:var(--acc)}
+.ev b{font-size:.98rem;line-height:1.25}.ev span.g{color:var(--acc2);font-size:.8rem;font-weight:700}.ev span.d{color:var(--mut);font-size:.82rem}
 [data-l]{display:none}
 html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
 </style>
@@ -85,7 +89,7 @@ html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
 
 <section class="hero">
   <h1><span data-l="en">Roblox games.<br><em>One wild ride.</em></span><span data-l="tr">Roblox oyunları.<br><em>Bol adrenalin.</em></span></h1>
-  <p><span data-l="en">Launch a ragdoll across six biomes, or survive the night shift at a haunted border checkpoint. Play free on Roblox.</span><span data-l="tr">Ragdoll'u altı biyom boyunca fırlat ya da perili bir sınır kapısında gece vardiyasından sağ çık. Roblox'ta ücretsiz oyna.</span></p>
+  <p><span data-l="en">Launch a ragdoll across six biomes, survive the night shift at a haunted border checkpoint, or build a crazy cart and send it off the ramp. Play free on Roblox.</span><span data-l="tr">Ragdoll'u altı biyom boyunca fırlat, perili bir sınır kapısında gece vardiyasından sağ çık ya da çılgın bir araba yapıp rampadan uçur. Roblox'ta ücretsiz oyna.</span></p>
   <a class="btn p" href="#games"><span data-l="en">See the games</span><span data-l="tr">Oyunlara göz at</span></a>
   <a class="btn s" href="https://www.youtube.com/@Omerti5Games" target="_blank" rel="noopener"><span data-l="en">Watch on YouTube</span><span data-l="tr">YouTube'da izle</span></a>
 </section>
@@ -95,7 +99,16 @@ html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
   <button type="button" class="code" data-code="NEWYEAR2027">NEWYEAR2027 <small><span data-l="en">Copy</span><span data-l="tr">Kopyala</span></small></button>
   <button type="button" class="code" data-code="OMERTI5">OMERTI5 <small><span data-l="en">Copy</span><span data-l="tr">Kopyala</span></small></button>
   <button type="button" class="code" data-code="LAUNCH2027">LAUNCH2027 <small><span data-l="en">Copy</span><span data-l="tr">Kopyala</span></small></button>
-  <p aria-live="polite" id="promo-msg"><span data-l="en">Redeem in Ragdoll Launch or Night Checkpoint, once per account.</span><span data-l="tr">Ragdoll Launch veya Gece Gümrüğü'nde kullan, hesap başına 1 kez.</span></p>
+  <p aria-live="polite" id="promo-msg"><span data-l="en">Redeem in Ragdoll Launch, Night Checkpoint or Crash Cart, once per account in each game.</span><span data-l="tr">Ragdoll Launch, Gece Gümrüğü veya Crash Cart'ta kullan, her oyunda hesap başına 1 kez.</span></p>
+</section>
+
+<section class="events" aria-label="New Year events">
+  <h3><span data-l="en">New Year Events &middot; from Dec 26</span><span data-l="tr">Yılbaşı Etkinlikleri &middot; 26 Aralık'tan itibaren</span></h3>
+  <div class="egrid">
+    <a class="ev" href="https://www.roblox.com/events/1243155348385301045" target="_blank" rel="noopener"><span class="g">Night Checkpoint</span><b>Midnight New Year Shift</b><span class="d"><span data-l="en">Starts Dec 26 &middot; tap to get notified</span><span data-l="tr">26 Aralık'ta başlıyor &middot; hatırlatma için dokun</span></span></a>
+    <a class="ev" href="https://www.roblox.com/events/7561550989315146383" target="_blank" rel="noopener"><span class="g">Crash Cart</span><b>Crash Cart: Golden Ramp!</b><span class="d"><span data-l="en">Dec 26 &ndash; Jan 5 &middot; launch celebration</span><span data-l="tr">26 Aralık &ndash; 5 Ocak &middot; çıkış kutlaması</span></span></a>
+    <a class="ev" href="https://www.roblox.com/events/6785475705143689794" target="_blank" rel="noopener"><span class="g">Ragdoll Launch</span><b><span data-l="en">New Year Event</span><span data-l="tr">Yılbaşı Etkinliği</span></b><span class="d"><span data-l="en">Starts Dec 26 &middot; tap to get notified</span><span data-l="tr">26 Aralık'ta başlıyor &middot; hatırlatma için dokun</span></span></a>
+  </div>
 </section>
 
 <section class="grid" id="games">
@@ -154,7 +167,7 @@ html[lang=en] [data-l=en],html[lang=tr] [data-l=tr]{display:revert}
 
 <section class="yt">
   <h3>YouTube @Omerti5Games</h3>
-  <p><span data-l="en">Shorts and clips from both games, new videos every week.</span><span data-l="tr">İki oyundan Shorts ve klipler, her hafta yeni videolar.</span></p>
+  <p><span data-l="en">Shorts and clips from all three games, new videos every week.</span><span data-l="tr">Üç oyundan Shorts ve klipler, her hafta yeni videolar.</span></p>
   <a class="btn p" href="https://www.youtube.com/@Omerti5Games" target="_blank" rel="noopener">youtube.com/@Omerti5Games</a>
 </section>
 
